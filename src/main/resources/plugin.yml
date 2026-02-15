@@ -1,17 +1,21 @@
-name: EnchantmentDisabler
-author: opd02
+name: SlEnchanterDisable
+author: SalyVn
 version: '${project.version}'
-main: me.opd.enchantmentdisabler.EnchantmentDisablerPlugin
-api-version: '1.20'
+main: me.salyvn.slenchanterdisable.SlEnchanterDisablePlugin
+api-version: '1.21'
+folia-supported: true
 commands:
   ed:
     description: Open enchant selection GUI or reload config
     usage: "/ed [reload]"
-    permission: enchantmentdisabler.admincommand
+    permission: slenchanterdisable.admin
 permissions:
-  enchantmentdisabler.admincommand:
-    description: Access to /ed GUI
+  slenchanterdisable.admin:
+    description: Access to /ed GUI and management
     default: op
-  enchantmentdisabler.reload:
-    description: Allows reloading the plugin config and caches
+  slenchanterdisable.reload:
+    description: Allows reloading the plugin config
+    default: op
+  slenchanterdisable.bypass:
+    description: Bypass enchantment restrictions (items not stripped)
     default: op
